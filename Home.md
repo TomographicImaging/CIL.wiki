@@ -1,5 +1,10 @@
 Welcome to the CCPi-Framework wiki!
 
+## Machine precision
+
+Some calculations should return the same value but are different. This may depend on the type of the arrays.
+See https://github.com/vais-ral/CCPi-Framework/pull/273 and https://github.com/vais-ral/CCPi-Framework/issues/292
+
 ## Docstring conventions
 
 Python Docstrings are written in [restructured text](http://docutils.sourceforge.net/docs/ref/rst/restructuredtext.html). Normally main elements we would use are in the example below
